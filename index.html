@@ -1,0 +1,1513 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>久久情操在线_情感成长视频社区_原创治愈内容平台</title>
+<meta name="description" content="久久情操在线官方网站，专注情感成长与生活治愈的原创视频社区，汇聚专业创作者，持续输出高品质内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d50'/%3E%3Cpath d='M20 40c0-8 6-14 12-14s12 6 12 14' stroke='%23f4e9d4' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='18' r='5' fill='%23e0b05a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green:#2f5d50;
+  --green-deep:#1f3f36;
+  --green-soft:#dce8e0;
+  --earth:#a97c50;
+  --earth-soft:#ede2d2;
+  --cream:#f7f4ec;
+  --ink:#23302b;
+  --ink-soft:#5a6b62;
+  --line:#d9e0d8;
+  --amber:#d9a441;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,63,54,.08);
+  --radius:16px;
+  --header-h:112px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header-h)}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+h1,h2,h3,h4{line-height:1.3;font-weight:800}
+.wrap{width:min(1180px,92%);margin:0 auto}
+section{scroll-margin-top:var(--header-h)}
+
+/* ===== 吸顶：公告条 + 页头 ===== */
+.sticky-shell{position:sticky;top:0;z-index:100}
+.announce{
+  background:linear-gradient(90deg,var(--green-deep),var(--green));
+  color:#f2ead9;
+  font-size:13.5px;
+  padding:9px 0;
+  letter-spacing:.2px;
+}
+.announce .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.announce .badge{
+  background:var(--amber);color:#2a1f0d;font-weight:800;
+  font-size:12px;padding:2px 9px;border-radius:999px;flex:none;
+}
+.announce-list{display:flex;gap:26px;flex-wrap:wrap;flex:1;overflow:hidden}
+.announce-list li{opacity:.95;white-space:nowrap}
+.announce-list li b{color:#ffdf9e;font-weight:700}
+.announce .date{font-size:12px;opacity:.7;flex:none}
+
+header.site{
+  background:rgba(247,244,236,.96);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .25s ease;
+}
+header.site.scrolled{box-shadow:0 6px 20px rgba(31,63,54,.1)}
+.nav-row{display:flex;align-items:center;gap:22px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:11px;flex:none}
+.logo-mark{
+  width:42px;height:42px;border-radius:12px;flex:none;
+  background:radial-gradient(circle at 30% 25%,#4d8a76,var(--green-deep));
+  display:grid;place-items:center;color:#f4e9d4;font-weight:900;font-size:18px;
+  box-shadow:inset 0 0 0 2px rgba(244,233,212,.25);
+}
+.logo-txt strong{display:block;font-size:18px;letter-spacing:.5px;color:var(--green-deep)}
+.logo-txt span{display:block;font-size:11px;color:var(--ink-soft);letter-spacing:2px}
+nav.main{display:flex;gap:4px;flex:1;flex-wrap:wrap}
+nav.main a{
+  padding:8px 13px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--ink-soft);
+  transition:.2s;white-space:nowrap;
+}
+nav.main a:hover,nav.main a.active{background:var(--green-soft);color:var(--green-deep)}
+.search-box{
+  display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:5px 6px 5px 14px;flex:none;width:230px;
+}
+.search-box input{border:none;outline:none;font-size:13.5px;width:100%;background:transparent;color:var(--ink)}
+.search-box button{
+  background:var(--green);color:#fff;border-radius:999px;width:30px;height:30px;
+  display:grid;place-items:center;flex:none;transition:.2s;
+}
+.search-box button:hover{background:var(--green-deep)}
+.search-hint{font-size:12px;color:var(--green);margin-top:6px;display:none}
+.search-hint.show{display:block}
+.burger{display:none;flex-direction:column;gap:5px;padding:8px;flex:none}
+.burger span{width:24px;height:2.4px;background:var(--green-deep);border-radius:2px;transition:.25s}
+
+/* ===== HERO 6:4 大幅图文 ===== */
+.hero{padding:52px 0 40px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:auto -180px -220px auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(169,124,80,.16),transparent 68%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center;position:relative}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;background:var(--green-soft);color:var(--green-deep);
+  font-size:13px;font-weight:700;padding:6px 15px;border-radius:999px;margin-bottom:20px;
+  border:1px solid #c6d8cd;
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--amber);display:inline-block}
+h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.5px;color:var(--green-deep);margin-bottom:18px}
+h1 em{font-style:normal;color:var(--earth);position:relative;white-space:nowrap}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:10px;z-index:-1;
+  background:linear-gradient(90deg,rgba(217,164,65,.45),rgba(217,164,65,.08));border-radius:4px;
+}
+.hero-lead{font-size:16px;color:var(--ink-soft);margin-bottom:22px;max-width:52ch}
+.hero-intro{
+  font-size:14.5px;color:var(--ink-soft);background:#fff;border-left:4px solid var(--green);
+  border-radius:0 12px 12px 0;padding:16px 20px;margin-bottom:26px;box-shadow:var(--shadow);
+}
+.hero-stats{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.stat{
+  flex:1 1 120px;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:24px;color:var(--green-deep);letter-spacing:-.5px}
+.stat span{font-size:12.5px;color:var(--ink-soft)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:700;
+  padding:11px 24px;border-radius:999px;transition:.22s;
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(47,93,80,.28)}
+.btn-primary:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid var(--green);color:var(--green-deep);background:#fff}
+.btn-ghost:hover{background:var(--green-soft)}
+.btn-amber{background:var(--amber);color:#2a1f0d}
+.btn-amber:hover{filter:brightness(1.06);transform:translateY(-2px)}
+
+.hero-visual{position:relative}
+.hero-frame{border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(31,63,54,.2);position:relative}
+.hero-frame svg{display:block;width:100%;height:auto}
+.hero-badge{
+  position:absolute;left:18px;bottom:18px;background:rgba(247,244,236,.94);
+  border-radius:14px;padding:10px 16px;font-size:12.5px;font-weight:700;color:var(--green-deep);
+  display:flex;align-items:center;gap:8px;box-shadow:var(--shadow);
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:#43a06e;display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.float-chip{
+  position:absolute;right:-14px;top:26px;background:#fff;border-radius:14px;padding:10px 16px;
+  box-shadow:var(--shadow);font-size:12.5px;font-weight:700;color:var(--ink);
+  border:1px solid var(--line);display:flex;align-items:center;gap:8px;
+}
+.float-chip b{color:var(--earth);font-size:15px}
+
+/* ===== 通用 section 标题 ===== */
+.sec{padding:60px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head .eyebrow{font-size:12.5px;font-weight:800;letter-spacing:3px;color:var(--earth);margin-bottom:8px}
+h2{font-size:clamp(23px,3vw,32px);color:var(--green-deep);letter-spacing:-.4px}
+.sec-head p{font-size:14px;color:var(--ink-soft);max-width:52ch;margin-top:8px}
+.sec-link{font-size:13.5px;font-weight:700;color:var(--green);border-bottom:2px solid var(--green-soft);padding-bottom:2px;white-space:nowrap}
+.sec-link:hover{border-color:var(--green)}
+.band{background:#fff}
+.band-green{background:linear-gradient(180deg,#f0f5f1,#f7f4ec)}
+
+/* ===== 焦点内容 + 视频列表 ===== */
+.focus-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-bottom:30px}
+.focus-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);transition:.25s;display:flex;flex-direction:column;
+}
+.focus-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(31,63,54,.14)}
+.focus-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--green-soft)}
+.focus-thumb svg{width:100%;height:100%}
+.focus-thumb .play{
+  position:absolute;inset:0;display:grid;place-items:center;
+  background:linear-gradient(180deg,transparent 55%,rgba(20,40,33,.5));
+}
+.focus-thumb .play i{
+  width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.92);
+  display:grid;place-items:center;color:var(--green-deep);font-size:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,.2);transition:.2s;
+}
+.focus-card:hover .play i{transform:scale(1.1);background:var(--amber);color:#2a1f0d}
+.focus-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.focus-body h3{font-size:18px;margin-bottom:9px;color:var(--ink)}
+.focus-body p{font-size:13.5px;color:var(--ink-soft);flex:1;margin-bottom:14px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tag{
+  font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;
+  background:var(--earth-soft);color:#7a5530;
+}
+.tag.green{background:var(--green-soft);color:var(--green-deep)}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12.5px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px}
+.meta-stats{display:flex;gap:14px;flex-wrap:wrap}
+.meta-stats span{display:inline-flex;align-items:center;gap:4px}
+.act-btn{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;
+  padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;transition:.2s;
+}
+.act-btn:hover{border-color:var(--green);color:var(--green-deep);background:var(--green-soft)}
+.act-btn.on{background:var(--green);color:#fff;border-color:var(--green)}
+.act-btn.fav.on{background:var(--earth);border-color:var(--earth);color:#fff}
+
+/* 视频条目列表 */
+.vlist{background:#fff;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.vitem{
+  display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;
+  padding:18px 22px;border-bottom:1px solid var(--line);transition:.2s;
+}
+.vitem:last-child{border-bottom:none}
+.vitem:hover{background:#fbfaf5}
+.vnum{
+  width:34px;height:34px;border-radius:10px;background:var(--green-soft);color:var(--green-deep);
+  display:grid;place-items:center;font-weight:900;font-size:14px;flex:none;
+}
+.vitem:nth-child(1) .vnum{background:var(--green);color:#fff}
+.vitem:nth-child(2) .vnum{background:var(--amber);color:#2a1f0d}
+.vmain h3{font-size:15.5px;margin-bottom:5px}
+.vmain p{font-size:13px;color:var(--ink-soft);margin-bottom:8px;max-width:70ch}
+.vmain .tags{margin-bottom:0}
+.vside{text-align:right;font-size:12px;color:var(--ink-soft);white-space:nowrap}
+.vside .v-act{display:flex;gap:8px;margin-top:8px;justify-content:flex-end}
+
+/* ===== 关键词深度解析 ===== */
+.analysis-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.analysis-card{
+  background:#fff;border-radius:var(--radius);padding:28px 30px;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.analysis-card h3{font-size:18.5px;color:var(--green-deep);margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.analysis-card h3::before{content:"";width:5px;height:20px;border-radius:3px;background:var(--earth);flex:none}
+.analysis-card p{font-size:14px;color:var(--ink-soft);margin-bottom:13px;text-align:justify}
+.analysis-card p b{color:var(--ink);font-weight:700}
+.analysis-wide{grid-column:1/-1}
+
+/* ===== 专题 / 企划 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:24px;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.25s;position:relative;overflow:hidden;
+}
+.topic::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--green)}
+.topic:nth-child(2)::before{background:var(--amber)}
+.topic:nth-child(3)::before{background:var(--earth)}
+.topic:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(31,63,54,.14)}
+.topic .status{
+  align-self:flex-start;font-size:11.5px;font-weight:800;padding:3px 11px;border-radius:999px;
+  background:var(--green-soft);color:var(--green-deep);margin-bottom:14px;
+}
+.topic .status.warm{background:#fbeed6;color:#8a5d15}
+.topic h3{font-size:17.5px;margin-bottom:9px}
+.topic>p{font-size:13.5px;color:var(--ink-soft);margin-bottom:15px}
+.topic ol{counter-reset:t;display:flex;flex-direction:column;gap:9px;margin-bottom:16px}
+.topic ol li{
+  counter-increment:t;font-size:13px;color:var(--ink);display:flex;gap:10px;align-items:flex-start;
+  border-bottom:1px dashed var(--line);padding-bottom:9px;
+}
+.topic ol li:last-child{border-bottom:none;padding-bottom:0}
+.topic ol li::before{
+  content:counter(t,decimal-leading-zero);font-weight:900;color:var(--earth);font-size:11.5px;flex:none;
+  background:var(--earth-soft);width:24px;height:24px;border-radius:7px;display:grid;place-items:center;
+}
+.topic .topic-go{margin-top:auto;font-size:13px;font-weight:700;color:var(--green);display:inline-flex;align-items:center;gap:6px}
+.topic .topic-go:hover{gap:11px}
+
+/* ===== 创作者矩阵（双列简介） ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.author-card{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:22px 24px;
+  display:flex;gap:18px;box-shadow:var(--shadow);transition:.25s;
+}
+.author-card:hover{transform:translateY(-3px);border-color:#bcd0c5}
+.avatar{
+  width:62px;height:62px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:900;font-size:22px;color:#fff;letter-spacing:-1px;
+}
+.a1{background:linear-gradient(135deg,#3d7361,#1f3f36)}
+.a2{background:linear-gradient(135deg,#c99a5b,#8a5d15);color:#fff8e9}
+.a3{background:linear-gradient(135deg,#7a9fb5,#3f6577)}
+.a4{background:linear-gradient(135deg,#a97c50,#6d4c2c)}
+.a5{background:linear-gradient(135deg,#8a8f5c,#4d5129)}
+.a6{background:linear-gradient(135deg,#b9798a,#7a3d4c)}
+.author-info{min-width:0;flex:1}
+.author-info h3{font-size:16.5px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:4px}
+.verify{font-size:11px;font-weight:800;background:var(--green-soft);color:var(--green-deep);padding:2px 8px;border-radius:999px}
+.author-field{font-size:12.5px;color:var(--earth);font-weight:700;margin-bottom:8px}
+.author-desc{font-size:13px;color:var(--ink-soft);margin-bottom:11px}
+.author-nums{display:flex;gap:18px;font-size:12px;color:var(--ink-soft)}
+.author-nums b{color:var(--green-deep);font-size:13.5px}
+.author-more{margin-top:11px}
+.author-more button{
+  font-size:12.5px;font-weight:700;color:var(--green);border:1px solid var(--line);
+  padding:4px 13px;border-radius:999px;transition:.2s;background:#fff;
+}
+.author-more button:hover{background:var(--green-soft);border-color:var(--green)}
+
+/* ===== 数据榜单 ===== */
+.rank-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.rank-box{background:#fff;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.rank-head{padding:18px 24px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.rank-head h3{font-size:16px;color:var(--green-deep)}
+.rank-head span{font-size:12px;color:var(--ink-soft)}
+.rank-list li{
+  display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;
+  padding:13px 24px;font-size:13.5px;border-bottom:1px dashed var(--line);
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-list li:hover{background:#fbfaf5}
+.rk{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;font-weight:900;font-size:12px;background:var(--green-soft);color:var(--green-deep);flex:none}
+.rank-list li:nth-child(1) .rk{background:var(--amber);color:#2a1f0d}
+.rank-list li:nth-child(2) .rk{background:#ccd8d0;color:var(--ink)}
+.rank-list li:nth-child(3) .rk{background:var(--earth-soft);color:#7a5530}
+.rank-list .rt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-list .rv{font-size:12px;color:var(--ink-soft);white-space:nowrap}
+.rank-list .rv b{color:var(--earth)}
+
+/* ===== 用户评价（双列短评） ===== */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmt{
+  background:#fff;border-radius:14px;border:1px solid var(--line);padding:18px 20px;
+  box-shadow:0 4px 14px rgba(31,63,54,.05);transition:.22s;
+}
+.cmt:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.cmt-top{display:flex;align-items:center;gap:11px;margin-bottom:11px}
+.cmt-avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:900;color:#fff;flex:none}
+.cmt-name{font-size:13.5px;font-weight:700}
+.cmt-time{font-size:11.5px;color:var(--ink-soft)}
+.cmt p{font-size:13.5px;color:var(--ink-soft)}
+.cmt .cmt-meta{margin-top:11px;font-size:11.5px;color:var(--ink-soft);display:flex;gap:14px;border-top:1px dashed var(--line);padding-top:9px}
+.stars{color:var(--amber);letter-spacing:1px;font-size:12px}
+
+/* ===== 企业动态 ===== */
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.news-item{
+  background:#fff;border-radius:14px;border-left:4px solid var(--green);
+  padding:18px 22px;box-shadow:0 4px 14px rgba(31,63,54,.05);
+}
+.news-item:nth-child(2n){border-left-color:var(--amber)}
+.news-item time{font-size:12px;font-weight:800;color:var(--earth);letter-spacing:.5px}
+.news-item h3{font-size:15px;margin:6px 0 6px}
+.news-item p{font-size:13px;color:var(--ink-soft)}
+
+/* ===== 合作品牌 ===== */
+.partner-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 16px;
+  display:flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:14px;
+  color:var(--ink-soft);transition:.22s;
+}
+.partner i{width:10px;height:10px;border-radius:3px;background:var(--green);flex:none;transform:rotate(45deg)}
+.partner:nth-child(2n) i{background:var(--amber)}
+.partner:nth-child(3n) i{background:var(--earth)}
+.partner:hover{color:var(--green-deep);border-color:var(--green);transform:translateY(-3px)}
+
+/* ===== FAQ ===== */
+.faq-wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;
+  box-shadow:0 3px 10px rgba(31,63,54,.04);transition:.2s;
+}
+details.faq[open]{border-color:var(--green);background:#fcfdfb}
+details.faq summary{
+  font-size:14px;font-weight:700;cursor:pointer;list-style:none;display:flex;
+  align-items:center;justify-content:space-between;gap:12px;color:var(--ink);
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";font-size:19px;font-weight:400;color:var(--green);flex:none;transition:.2s;line-height:1;
+}
+details.faq[open] summary::after{content:"−";transform:rotate(180deg)}
+details.faq p{font-size:13.5px;color:var(--ink-soft);margin-top:11px;padding-top:11px;border-top:1px dashed var(--line)}
+
+/* ===== 投稿 CTA ===== */
+.cta{
+  background:radial-gradient(circle at 88% 18%,#3a7463,var(--green-deep) 72%);
+  border-radius:24px;padding:48px 44px;color:#f2ead9;display:grid;
+  grid-template-columns:1fr auto;gap:30px;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(22px,3vw,30px);margin-bottom:10px}
+.cta p{font-size:14.5px;color:#cfdcd4;max-width:52ch}
+.cta .cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+.cta .btn-amber{box-shadow:0 8px 22px rgba(217,164,65,.3)}
+
+/* ===== Footer ===== */
+footer.site{
+  background:var(--green-deep);color:#c2d2ca;padding:52px 0 0;margin-top:20px;font-size:13.5px;
+}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:34px;padding-bottom:38px}
+footer.site h4{color:#fff;font-size:14.5px;margin-bottom:15px;letter-spacing:.5px}
+footer.site .f-brand{display:flex;align-items:center;gap:11px;margin-bottom:14px}
+footer.site .f-brand .logo-mark{background:radial-gradient(circle at 30% 25%,#4d8a76,#2a4f44)}
+footer.site .f-brand strong{color:#fff;font-size:17px}
+footer.site p{font-size:13px;color:#a9beb4;line-height:1.85}
+footer.site ul li{margin-bottom:9px}
+footer.site ul a:hover{color:var(--amber)}
+.badge-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+.badge-row span{font-size:11.5px;border:1px solid #3f6357;border-radius:999px;padding:3px 11px;color:#a9beb4}
+.foot-bottom{border-top:1px solid #35554b;padding:20px 0 26px;font-size:12.5px;color:#8ba69b;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+.foot-bottom .f-links{display:flex;gap:18px;flex-wrap:wrap}
+
+/* ===== Toast / Modal ===== */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:400;
+  background:var(--green-deep);color:#f2ead9;font-size:13.5px;font-weight:600;
+  padding:11px 22px;border-radius:999px;box-shadow:0 12px 32px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;z-index:300;background:rgba(19,35,29,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:20px;overflow-y:auto;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--cream);border-radius:20px;width:min(520px,100%);padding:30px 32px;
+  box-shadow:0 30px 80px rgba(0,0,0,.35);position:relative;animation:pop .26s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{font-size:19px;color:var(--green-deep);margin-bottom:6px}
+.modal .m-sub{font-size:13px;color:var(--ink-soft);margin-bottom:18px}
+.modal label{display:block;font-size:12.5px;font-weight:700;color:var(--ink);margin:12px 0 6px}
+.modal input,.modal textarea,.modal select{
+  width:100%;font-family:inherit;font-size:13.5px;padding:10px 13px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;outline:none;color:var(--ink);transition:.2s;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(47,93,80,.12)}
+.modal textarea{resize:vertical;min-height:84px}
+.modal-close{
+  position:absolute;right:16px;top:14px;width:32px;height:32px;border-radius:50%;
+  display:grid;place-items:center;font-size:18px;color:var(--ink-soft);background:#fff;
+  border:1px solid var(--line);transition:.2s;
+}
+.modal-close:hover{background:var(--green-soft);color:var(--green-deep)}
+.modal .m-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:22px;bottom:26px;z-index:200;width:46px;height:46px;border-radius:50%;
+  background:var(--green);color:#fff;display:grid;place-items:center;font-size:19px;
+  box-shadow:0 10px 26px rgba(47,93,80,.35);opacity:0;pointer-events:none;transition:.28s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--green-deep);transform:translateY(-3px)}
+
+/* ===== 响应式 ===== */
+@media (max-width:960px){
+  :root{--header-h:104px}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:var(--cream);
+    border-bottom:1px solid var(--line);flex-direction:column;gap:2px;padding:12px 4%;
+    display:none;box-shadow:0 16px 30px rgba(31,63,54,.12);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:11px 14px;border-radius:10px}
+  .burger{display:flex;margin-left:auto}
+  .nav-row{position:relative;flex-wrap:wrap;gap:12px}
+  .search-box{width:100%;order:5}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero{padding:36px 0 30px}
+  .float-chip{right:8px;top:12px}
+  .focus-grid,.analysis-grid,.author-grid,.rank-grid,.comment-grid,.news-grid,.faq-wrap,.topic-grid{grid-template-columns:1fr}
+  .announce-list{gap:16px}
+  .announce-list li:nth-child(n+3){display:none}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;padding:34px 26px}
+  .partner-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .vitem{grid-template-columns:auto 1fr;gap:14px}
+  .vside{grid-column:2;text-align:left;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  .vside .v-act{margin-top:0}
+}
+@media (max-width:560px){
+  .sec{padding:44px 0}
+  .hero-stats{flex-direction:column}
+  .stat{flex:1 1 auto}
+  .foot-grid{grid-template-columns:1fr}
+  .partner-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .author-card{flex-direction:column;text-align:left}
+  .modal{padding:24px 20px}
+  .announce-list li:nth-child(n+2){display:none}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头（吸顶） -->
+<div class="sticky-shell">
+  <div class="announce">
+    <div class="wrap">
+      <span class="badge">官方发布</span>
+      <ul class="announce-list">
+        <li><b>11/25</b> 冬季专题《靠近一点，就能暖一点》正式上线</li>
+        <li><b>11/23</b> 久久情操在线创作者扶持计划第 4 期开放报名</li>
+        <li><b>11/21</b> 「城市夜归人」系列新增 12 条高清原创视频</li>
+        <li><b>11/18</b> 情感内容规范 2.0 版发布，社区共建持续运营</li>
+      </ul>
+      <span class="date">2026.11.27 更新</span>
+    </div>
+  </div>
+
+  <header class="site" id="siteHeader">
+    <div class="wrap nav-row">
+      <a class="logo" href="#top" aria-label="久久情操在线官方网站首页">
+        <span class="logo-mark">久</span>
+        <span class="logo-txt">
+          <strong>久久情操在线</strong>
+          <span>EMOTION VIDEO</span>
+        </span>
+      </a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main" id="mainNav">
+        <a href="#top" class="active">首页</a>
+        <a href="#focus">精选内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#rank">数据榜单</a>
+        <a href="#voices">用户评价</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索情感、成长、治愈视频" aria-label="站内搜索">
+        <button id="searchBtn" aria-label="搜索">🔍</button>
+      </div>
+    </div>
+    <div class="wrap"><div class="search-hint" id="searchHint"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏：6:4 大幅图文 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="hero-tag"><i></i>情感成长视频社区 · 官方网站</span>
+        <h1>久久情操在线，让每一段<em>情绪</em>都被认真对待</h1>
+        <p class="hero-lead">作为深耕情感与成长垂直领域的原创视频品牌，久久情操在线以真实影像连接专业创作者与千万用户，持续建设高品质内容生态。</p>
+        <div class="hero-intro">
+          久久情操在线官方网站定位为情感生活影像平台，企业自 2019 年持续运营至今，聚焦关系修复、情绪管理、亲子沟通与自我成长等主题。我们坚持原创、正版与高清标准，用访谈、记录与教程三类内容回应真实的困惑，让社区成为值得信赖的陪伴空间。
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b data-count="2680">0</b><span>原创高清视频（部）</span></div>
+          <div class="stat"><b data-count="186">0</b><span>签约创作者（位）</span></div>
+          <div class="stat"><b data-count="4120">0</b><span>社区日均互动（万）</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#focus">观看精选内容</a>
+          <a class="btn btn-ghost" href="#creators">认识创作者</a>
+          <button class="btn btn-amber" id="openSubmit1">我要投稿</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <svg viewBox="0 0 640 480" role="img" aria-label="久久情操在线首屏主视觉：暖阳窗边的两人对坐交谈场景">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f6e7c8"/><stop offset="1" stop-color="#e9d9b6"/>
+              </linearGradient>
+              <linearGradient id="room" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#38695a"/><stop offset="1" stop-color="#22453a"/>
+              </linearGradient>
+              <linearGradient id="table" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#b98a5a"/><stop offset="1" stop-color="#8d6238"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="480" fill="url(#room)"/>
+            <!-- 窗户 -->
+            <rect x="352" y="46" width="238" height="214" rx="14" fill="url(#sky)"/>
+            <rect x="352" y="46" width="238" height="214" rx="14" fill="none" stroke="#1b382f" stroke-width="10"/>
+            <line x1="471" y1="46" x2="471" y2="260" stroke="#1b382f" stroke-width="9"/>
+            <line x1="352" y1="153" x2="590" y2="153" stroke="#1b382f" stroke-width="9"/>
+            <circle cx="420" cy="112" r="30" fill="#f2c66d" opacity=".85"/>
+            <path d="M352 260 L590 260 L590 232 Q500 250 352 236 Z" fill="#f6e7c8" opacity=".18"/>
+            <!-- 地面 -->
+            <rect x="0" y="356" width="640" height="124" fill="#1a352c"/>
+            <ellipse cx="270" cy="404" rx="220" ry="34" fill="#2c5145" opacity=".8"/>
+            <!-- 对坐的两个人 -->
+            <g>
+              <circle cx="196" cy="252" r="30" fill="#e4b98d"/>
+              <path d="M170 244 q26 -34 52 0 q-6 -26 -26 -28 q-20 2 -26 28z" fill="#3b2a20"/>
+              <path d="M150 356 q0 -74 46 -80 q46 6 46 80 z" fill="#d9a441"/>
+              <rect x="178" y="300" width="36" height="56" rx="16" fill="#c1842f" opacity=".55"/>
+            </g>
+            <g>
+              <circle cx="330" cy="262" r="27" fill="#c99466"/>
+              <path d="M305 254 q25 -30 50 0 q-4 -24 -25 -26 q-21 2 -25 26z" fill="#241a14"/>
+              <path d="M288 356 q0 -68 42 -74 q42 6 42 74 z" fill="#e8e0cb"/>
+              <rect x="312" y="306" width="36" height="50" rx="15" fill="#cfc4a9" opacity=".7"/>
+            </g>
+            <!-- 桌子与两侧 -->
+            <ellipse cx="263" cy="364" rx="146" ry="22" fill="url(#table)" opacity=".92"/>
+            <rect x="249" y="366" width="28" height="58" rx="7" fill="#6d4a28"/>
+            <circle cx="236" cy="348" r="9" fill="#f2ead9"/>
+            <circle cx="292" cy="350" r="9" fill="#f2ead9"/>
+            <path d="M36 402 q60 -30 118 0" stroke="#4c7d6b" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <circle cx="96" cy="386" r="14" fill="#5c927e" opacity=".85"/>
+            <!-- 播放标记 -->
+            <circle cx="486" cy="176" r="0" fill="none"/>
+          </svg>
+        </div>
+        <div class="hero-badge"><i></i>本周热播 · 关系修复访谈实录</div>
+        <div class="float-chip">社区口碑 <b>9.6</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 + 视频列表 -->
+  <section class="sec band" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">FEATURED CONTENT</div>
+          <h2>久久情操在线精选内容 · 本周焦点</h2>
+          <p>聚焦真实关系里的具体难题，用原创高清影像给出可落地的方法与可共情的视角。</p>
+        </div>
+        <a class="sec-link" href="#videos">查看全部内容 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card">
+          <div class="focus-thumb">
+            <svg viewBox="0 0 640 360" role="img" aria-label="焦点视频封面：黄昏客厅里母女轻声对话的暖色调画面">
+              <defs>
+                <linearGradient id="f1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f0c47a"/><stop offset="1" stop-color="#c07a4a"/>
+                </linearGradient>
+                <linearGradient id="f1b" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#8d5c3e"/><stop offset="1" stop-color="#5c3826"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#f1)"/>
+              <rect y="228" width="640" height="132" fill="url(#f1b)"/>
+              <circle cx="512" cy="88" r="46" fill="#fff2cf" opacity=".75"/>
+              <rect x="72" y="120" width="150" height="112" rx="8" fill="#f7e6c6" opacity=".55"/>
+              <line x1="147" y1="120" x2="147" y2="232" stroke="#8d5c3e" stroke-width="5"/>
+              <circle cx="256" cy="182" r="26" fill="#e6b388"/>
+              <path d="M232 176 q24 -30 48 0 q-4 -24 -24 -26 q-20 2 -24 26z" fill="#3a271b"/>
+              <path d="M206 320 q0 -82 50 -88 q50 6 50 88 z" fill="#7d4f3a"/>
+              <circle cx="352" cy="196" r="21" fill="#d3a077"/>
+              <path d="M333 190 q19 -24 38 0 q-4 -19 -19 -21 q-15 2 -19 21z" fill="#2c1e15"/>
+              <path d="M312 320 q0 -72 40 -78 q40 6 40 78 z" fill="#e3cdb2"/>
+              <rect x="180" y="286" width="220" height="16" rx="8" fill="#a26b45" opacity=".7"/>
+            </svg>
+            <div class="play"><i>▶</i></div>
+          </div>
+          <div class="focus-body">
+            <div class="tags"><span class="tag green">人物访谈</span><span class="tag">家庭沟通</span></div>
+            <h3>和妈妈第一次不吵架的 40 分钟</h3>
+            <p>把「你怎么总是不理解我」换成具体的一件事，谈话会发生什么？摄制组跟拍三组家庭，记录一次真实的沟通练习与后续 14 天回访。</p>
+            <div class="meta-row">
+              <div class="meta-stats">
+                <span>▶ 128.4万</span><span>♥ 3.2万</span><span>☆ 1.6万</span>
+              </div>
+              <button class="act-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="focus-card">
+          <div class="focus-thumb">
+            <svg viewBox="0 0 640 360" role="img" aria-label="焦点视频封面：雨夜城市街道里独自行走的身影与路灯光晕">
+              <defs>
+                <linearGradient id="f2" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#0f2731"/><stop offset="1" stop-color="#1d4a4a"/>
+                </linearGradient>
+                <linearGradient id="f2l" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#ffd88c" stop-opacity=".9"/><stop offset="1" stop-color="#ffd88c" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#f2)"/>
+              <rect x="440" y="60" width="8" height="240" fill="#2d5b5b"/>
+              <circle cx="444" cy="70" r="24" fill="#ffe6a6" opacity=".9"/>
+              <path d="M420 70 L468 70 L560 360 L330 360 Z" fill="url(#f2l)" opacity=".28"/>
+              <g stroke="#4a7f7a" stroke-width="2" opacity=".45">
+                <line x1="40" y1="30" x2="18" y2="120"/><line x1="120" y1="10" x2="96" y2="110"/>
+                <line x1="220" y1="26" x2="200" y2="120"/><line x1="330" y1="16" x2="310" y2="112"/>
+                <line x1="560" y1="24" x2="540" y2="120"/>
+              </g>
+              <rect y="286" width="640" height="74" fill="#0b1f26"/>
+              <ellipse cx="320" cy="318" rx="130" ry="14" fill="#ffd88c" opacity=".12"/>
+              <circle cx="318" cy="196" r="19" fill="#d8a978"/>
+              <path d="M282 300 q0 -68 36 -74 q36 6 36 74 z" fill="#2a4a4c"/>
+              <rect x="300" y="240" width="38" height="58" rx="16" fill="#203a3c"/>
+            </svg>
+            <div class="play"><i>▶</i></div>
+          </div>
+          <div class="focus-body">
+            <div class="tags"><span class="tag green">城市探索</span><span class="tag">情感故事</span></div>
+            <h3>城市夜归人：下班后那段没人知道的路</h3>
+            <p>晚上十点半，从地铁站到家门口有 11 分钟。我们跟随四位夜归人，记录他们在这段路上打的电话、听的歌和没说出口的情绪。</p>
+            <div class="meta-row">
+              <div class="meta-stats">
+                <span>▶ 96.7万</span><span>♥ 2.4万</span><span>☆ 1.1万</span>
+              </div>
+              <button class="act-btn fav" data-fav aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="vlist" id="videos">
+        <div class="vitem">
+          <div class="vnum">01</div>
+          <div class="vmain">
+            <h3>情绪急救箱：三分钟把火气降下来</h3>
+            <p>心理咨询师示范一套呼吸与命名情绪的短练习，通勤路上就能做完，配套文字攻略可下载。</p>
+            <div class="tags"><span class="tag green">教程干货</span><span class="tag">情绪管理</span></div>
+          </div>
+          <div class="vside">
+            <div>林知远 · 42.6万播放</div>
+            <div class="v-act">
+              <button class="act-btn" data-like aria-pressed="false">♥ 2.1万</button>
+              <button class="act-btn" data-copy>复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="vitem">
+          <div class="vnum">02</div>
+          <div class="vmain">
+            <h3>爸妈听不懂我说的话，该怎么办</h3>
+            <p>拆解三代人的表达习惯差异，给出一份可以照抄的「家庭对话开场白」清单与两次现场练习。</p>
+            <div class="tags"><span class="tag green">经验分享</span><span class="tag">亲子成长</span></div>
+          </div>
+          <div class="vside">
+            <div>沈栖 · 37.2万播放</div>
+            <div class="v-act">
+              <button class="act-btn" data-like aria-pressed="false">♥ 1.8万</button>
+              <button class="act-btn" data-copy>复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="vitem">
+          <div class="vnum">03</div>
+          <div class="vmain">
+            <h3>两个人的厨房：把争吵变成一顿晚饭</h3>
+            <p>一对结婚七年的夫妻用一次共同做菜，完成关系的重新靠近。全程无脚本，保留真实的沉默与和解。</p>
+            <div class="tags"><span class="tag green">日常记录</span><span class="tag">美食烹饪</span></div>
+          </div>
+          <div class="vside">
+            <div>周与禾 · 28.9万播放</div>
+            <div class="v-act">
+              <button class="act-btn" data-like aria-pressed="false">♥ 1.3万</button>
+              <button class="act-btn" data-copy>复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="vitem">
+          <div class="vnum">04</div>
+          <div class="vmain">
+            <h3>告别内耗的 21 天记录：一位产品经理的深夜自白</h3>
+            <p>用手写卡片记录每次焦虑的触发点，21 天后她整理出三个真正有效的应对动作，附完整表格。</p>
+            <div class="tags"><span class="tag green">深度测评</span><span class="tag">职场日常</span></div>
+          </div>
+          <div class="vside">
+            <div>顾南乔 · 24.3万播放</div>
+            <div class="v-act">
+              <button class="act-btn" data-like aria-pressed="false">♥ 1.1万</button>
+              <button class="act-btn" data-copy>复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="vitem">
+          <div class="vnum">05</div>
+          <div class="vmain">
+            <h3>一个人住的第三年，我给自己写了封信</h3>
+            <p>安静的独处影像，配合一封写给三年后自己的信。评论区收到超过 4000 条回信，社区持续共创。</p>
+            <div class="tags"><span class="tag green">治愈影像</span><span class="tag">生活方式</span></div>
+          </div>
+          <div class="vside">
+            <div>叶眠 · 21.5万播放</div>
+            <div class="v-act">
+              <button class="act-btn" data-like aria-pressed="false">♥ 9800</button>
+              <button class="act-btn" data-copy>复制链接</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词深度解析：不少于 800 字 -->
+  <section class="sec" id="deep">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">BRAND INSIGHT</div>
+          <h2>久久情操在线关键词解析 · 情感影像为什么需要长期主义</h2>
+          <p>关于平台定位、内容标准与社区机制的完整说明，帮助新用户理解我们如何做内容。</p>
+        </div>
+      </div>
+      <div class="analysis-grid">
+        <div class="analysis-card">
+          <h3>一、久久情操在线是什么，面向谁</h3>
+          <p>「久久情操在线」这个关键词由两个部分构成：<b>「久久」代表长期与陪伴</b>，也暗含时间维度上的稳定；<b>「情操」指向情感与品格的共同成长</b>，它比单纯的「情绪」更强调人对关系的理解能力。所以我们把平台定位为情感成长类视频社区，而不是一个只提供短暂安慰的内容货架。</p>
+          <p>平台服务三类人：一是在关系里遇到具体问题、希望找到可操作方法的普通用户；二是愿意公开分享经验、具备专业背景的创作者；三是希望获得情感沟通训练素材的企业与机构。三类需求共同构成我们的内容生态，也让久久情操在线官网上的每一条视频都有明确的落点。</p>
+          <p>在企业层面，我们是一家持续运营七年的内容公司，具备完整的选题评审、伦理审核与版权登记流程。所有上线内容均经过二次校对，涉及心理干预的选题必须由持证顾问复核，这是我们区别于泛情感内容的关键。</p>
+        </div>
+        <div class="analysis-card">
+          <h3>二、内容标准：真实、高清、可复用</h3>
+          <p>第一个标准是<b>真实</b>。我们拒绝剧本化的冲突与刻意制造的眼泪。拍摄前创作者需要提交选题动机说明，说明这条片子要回应的真实困惑是什么。访谈类内容保留嘉宾的停顿、犹豫与改口，因为这些细节才是观众真正能共情的部分。</p>
+          <p>第二个标准是<b>高清与原创</b>。全站视频采用 1080P 起步的原始素材，重要专题提供 4K 版本下载；所有封面与配图由站内设计团队原创绘制，不使用无授权素材。正版化不是为了合规表演，而是让创作者清楚知道自己的劳动被尊重。</p>
+          <p>第三个标准是<b>可复用</b>。每条教程类视频都会配套一份文字攻略、一张行动卡和一份常见误区说明，用户可以下载、打印、带到咨询室使用。我们相信真正有价值的情感内容，应该在关闭视频之后仍然起作用。</p>
+        </div>
+        <div class="analysis-card analysis-wide">
+          <h3>三、社区机制：让创作者被看见，让用户被回应</h3>
+          <p>久久情操在线的内容生态建立在双向机制上。<b>对创作者</b>，我们提供四层支持：选题库共享、拍摄与剪辑工作坊、流量扶持与商业对接。每位签约创作者都能看到自己作品的完播率、收藏率与评论情绪分布，用数据反推内容改进方向，而不是凭感觉调整。第 4 期扶持计划已开放报名，重点支持县域创作者与非虚构记录方向。</p>
+          <p><b>对用户</b>，我们建立三条回应路径：评论区由值班编辑每日整理高频困惑，形成下一期选题；每月一次「在线答疑夜」，创作者直播回应未解决的问题；内容页面提供举报与反馈入口，涉及不当引导的内容会在 24 小时内复核。用户至上是可被检验的流程，而不是口号。</p>
+          <p>关于长期主义，我们有一个朴素的判断：情感类内容的价值不体现在单条爆款，而体现在用户三个月后是否还记得某个方法、是否真的用过一次。因此平台把大量资源投入在系列化与专题化上——「靠近一点，就能暖一点」冬季专题已经连续做了四年，累计 68 条视频，形成一个可以被反复检索的成长档案库。</p>
+          <p>最后是社会责任。我们与三家社区服务中心合作，把沟通类课程做成公益版本，免费提供给社区工作者与家庭教育指导站；每年发布一份《情感内容消费观察》，公开平台在内容审核、创作者收入与用户反馈上的数据。我们相信一个品牌的影响力，来自它愿意被公开审视的程度。久久情操在线会继续在这条路上深耕，把精品内容做成可以被信赖的日常。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题 / 企划 -->
+  <section class="sec band-green" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">SERIES &amp; PROJECTS</div>
+          <h2>专题企划 · 久久情操在线的长期内容工程</h2>
+          <p>每个专题都按季度推进，包含访谈、记录与教程三类内容，形成可连续观看的成长档案。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status">更新中 · 第 4 季</span>
+          <h3>靠近一点，就能暖一点</h3>
+          <p>冬季关系修复专题。用 12 组真实家庭记录，讨论如何在寒冷季节里重新建立对话。</p>
+          <ol>
+            <li>第一次不吵架的 40 分钟（访谈实录）</li>
+            <li>给父母的语音留言：三句话版本</li>
+            <li>冬夜厨房：两个人的一顿饭</li>
+          </ol>
+          <a class="topic-go" href="#focus">进入专题 →</a>
+        </article>
+        <article class="topic">
+          <span class="status warm">招募中 · 报名开放</span>
+          <h3>县域情感记录者计划</h3>
+          <p>面向非一线城市创作者的扶持企划，提供设备借用、剪辑培训与首发流量位，全年 24 个名额。</p>
+          <ol>
+            <li>第 4 期报名通道与评审标准说明</li>
+            <li>往期作品：小镇婚姻登记处的下午</li>
+            <li>创作手册：如何拍摄不打扰的访谈</li>
+          </ol>
+          <a class="topic-go" href="#submit">了解报名 →</a>
+        </article>
+        <article class="topic">
+          <span class="status">已完结 · 可回看</span>
+          <h3>城市夜归人</h3>
+          <p>都市独居情绪记录企划。跟随 18 位夜归人走过他们的最后一段路，讨论孤独与自我修复。</p>
+          <ol>
+            <li>下班后那段没人知道的路（总集）</li>
+            <li>便利店关东煮与一次深呼吸</li>
+            <li>回到出租屋后的十分钟仪式</li>
+          </ol>
+          <a class="topic-go" href="#voices">看观众反馈 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵（双列简介） -->
+  <section class="sec" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">CREATORS</div>
+          <h2>创作者矩阵 · 专业而真实的记录者</h2>
+          <p>签约创作者来自心理咨询、教育、纪录片与写作等不同背景，共同维护久久情操在线的内容品质。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar a1">林</div>
+          <div class="author-info">
+            <h3>林知远 <span class="verify">官方认证</span></h3>
+            <div class="author-field">情绪管理 · 咨询师访谈</div>
+            <p class="author-desc">国家二级心理咨询师，从业十一年，擅长把认知行为方法翻译成普通人当天就能用的动作。主持平台《情绪急救箱》系列，累计答疑超过三千条，风格克制、不劝人坚强。</p>
+            <div class="author-nums"><span>作品 <b>142</b></span><span>粉丝 <b>86.3万</b></span></div>
+            <div class="author-more"><button data-author="林知远">查看简介</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a2">沈</div>
+          <div class="author-info">
+            <h3>沈栖 <span class="verify">官方认证</span></h3>
+            <div class="author-field">亲子沟通 · 家庭教育</div>
+            <p class="author-desc">中学语文教师转内容创作，长期记录普通家庭里的对话现场。她坚持不剪辑冲突最激烈的部分，认为那才是理解发生的入口。代表作《爸妈听不懂我说的话》。</p>
+            <div class="author-nums"><span>作品 <b>97</b></span><span>粉丝 <b>54.1万</b></span></div>
+            <div class="author-more"><button data-author="沈栖">查看简介</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a3">周</div>
+          <div class="author-info">
+            <h3>周与禾</h3>
+            <div class="author-field">日常记录 · 关系观察</div>
+            <p class="author-desc">纪录片摄影出身，擅长用长镜头等待情绪自然出现。夫妻厨房系列拍了三年，从不设计台词。他相信一顿饭的节奏，往往比一场对话更能说明两个人的关系状态。</p>
+            <div class="author-nums"><span>作品 <b>76</b></span><span>粉丝 <b>41.8万</b></span></div>
+            <div class="author-more"><button data-author="周与禾">查看简介</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a4">顾</div>
+          <div class="author-info">
+            <h3>顾南乔 <span class="verify">官方认证</span></h3>
+            <div class="author-field">职场情绪 · 自我成长</div>
+            <p class="author-desc">互联网产品经理，用工作方法解决情绪问题。她的视频常带表格与复盘记录，把内耗拆成可量化的触发点。写作直接、少煽情，被观众称为「情绪领域的工具派」。</p>
+            <div class="author-nums"><span>作品 <b>63</b></span><span>粉丝 <b>33.6万</b></span></div>
+            <div class="author-more"><button data-author="顾南乔">查看简介</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a5">叶</div>
+          <div class="author-info">
+            <h3>叶眠</h3>
+            <div class="author-field">治愈影像 · 独居生活</div>
+            <p class="author-desc">自由撰稿人与影像作者，专注独居生活的安静记录。画面多为自然光与固定机位，配以手写信旁白。她说自己不做治愈，只是把生活里本来安静的部分留得长一点。</p>
+            <div class="author-nums"><span>作品 <b>58</b></span><span>粉丝 <b>29.4万</b></span></div>
+            <div class="author-more"><button data-author="叶眠">查看简介</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar a6">许</div>
+          <div class="author-info">
+            <h3>许微澜</h3>
+            <div class="author-field">情感故事 · 女性访谈</div>
+            <p class="author-desc">前杂志编辑，现专注女性生命阶段访谈。她的提问温和但不停留在表面，常追问「那一刻你身体有什么感觉」。作品节奏偏慢，适合深夜完整观看。</p>
+            <div class="author-nums"><span>作品 <b>45</b></span><span>粉丝 <b>22.7万</b></span></div>
+            <div class="author-more"><button data-author="许微澜">查看简介</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 数据榜单 -->
+  <section class="sec band" id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">DATA &amp; RANKING</div>
+          <h2>数据榜单 · 用真实数据说话的内容口碑</h2>
+          <p>榜单每周一更新，统计维度包含完播率、收藏率与评论情绪分布，不接受商业干预。</p>
+        </div>
+      </div>
+      <div class="rank-grid">
+        <div class="rank-box">
+          <div class="rank-head"><h3>本周热度榜</h3><span>统计周期 11.17–11.23</span></div>
+          <ul class="rank-list">
+            <li><span class="rk">1</span><span class="rt">和妈妈第一次不吵架的 40 分钟</span><span class="rv"><b>98.6</b> 万</span></li>
+            <li><span class="rk">2</span><span class="rt">城市夜归人：下班后那段没人知道的路</span><span class="rv"><b>74.2</b> 万</span></li>
+            <li><span class="rk">3</span><span class="rt">情绪急救箱：三分钟把火气降下来</span><span class="rv"><b>61.5</b> 万</span></li>
+            <li><span class="rk">4</span><span class="rt">爸妈听不懂我说的话，该怎么办</span><span class="rv"><b>53.9</b> 万</span></li>
+            <li><span class="rk">5</span><span class="rt">告别内耗的 21 天记录</span><span class="rv"><b>47.3</b> 万</span></li>
+          </ul>
+        </div>
+        <div class="rank-box">
+          <div class="rank-head"><h3>新人创作者榜</h3><span>入驻 90 天内</span></div>
+          <ul class="rank-list">
+            <li><span class="rk">1</span><span class="rt">倪小满 · 县城婚姻登记处记录</span><span class="rv">新作 <b>6</b> 条</span></li>
+            <li><span class="rk">2</span><span class="rt">程屿 · 父子钓鱼日记</span><span class="rv">新作 <b>5</b> 条</span></li>
+            <li><span class="rk">3</span><span class="rt">柳七 · 分手后的三百天</span><span class="rv">新作 <b>9</b> 条</span></li>
+            <li><span class="rk">4</span><span class="rt">安夏 · 养老院里的对话课</span><span class="rv">新作 <b>4</b> 条</span></li>
+            <li><span class="rk">5</span><span class="rt">陈听 · 一个人装修一间房</span><span class="rv">新作 <b>7</b> 条</span></li>
+          </ul>
+        </div>
+        <div class="rank-box">
+          <div class="rank-head"><h3>口碑好评榜</h3><span>收藏率加权</span></div>
+          <ul class="rank-list">
+            <li><span class="rk">1</span><span class="rt">一个人的第三年，我给自己写了封信</span><span class="rv">好评率 <b>97%</b></span></li>
+            <li><span class="rk">2</span><span class="rt">两个人的厨房：把争吵变成一顿晚饭</span><span class="rv">好评率 <b>95%</b></span></li>
+            <li><span class="rk">3</span><span class="rt">如何开口说「我需要你帮个忙」</span><span class="rv">好评率 <b>94%</b></span></li>
+            <li><span class="rk">4</span><span class="rt">孩子沉默时，先别急着问为什么</span><span class="rv">好评率 <b>93%</b></span></li>
+            <li><span class="rk">5</span><span class="rt">在县城做情感记录的这一年</span><span class="rv">好评率 <b>92%</b></span></li>
+          </ul>
+        </div>
+        <div class="rank-box">
+          <div class="rank-head"><h3>平台运行数据</h3><span>截至 2026.11</span></div>
+          <ul class="rank-list">
+            <li><span class="rk">A</span><span class="rt">累计原创高清视频</span><span class="rv"><b>2680</b> 部</span></li>
+            <li><span class="rk">B</span><span class="rt">签约与合作创作者</span><span class="rv"><b>186</b> 位</span></li>
+            <li><span class="rk">C</span><span class="rt">内容复核平均时长</span><span class="rv"><b>18</b> 小时</span></li>
+            <li><span class="rk">D</span><span class="rt">公益课程覆盖社区</span><span class="rv"><b>34</b> 个</span></li>
+            <li><span class="rk">E</span><span class="rt">专题连续运营年数</span><span class="rv"><b>7</b> 年</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价（双列短评） -->
+  <section class="sec" id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">COMMUNITY VOICES</div>
+          <h2>用户评价 · 社区里真实发生的改变</h2>
+          <p>来自评论、反馈表单与线下工作坊的公开留言，均已获得用户授权展示。</p>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <article class="cmt">
+          <div class="cmt-top">
+            <div class="cmt-avatar" style="background:#3d7361">阿</div>
+            <div><div class="cmt-name">阿岚</div><div class="cmt-time">11 月 24 日 · 看完《40 分钟》后</div></div>
+          </div>
+          <p>跟着视频里的开场白练习了三次，第四次真的和我妈坐下来聊了半小时，没有吵。以前觉得这些内容都是鸡汤，这次是真的被我用了出来。</p>
+          <div class="cmt-meta"><span class="stars">★★★★★</span><span>有帮助</span></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top">
+            <div class="cmt-avatar" style="background:#a97c50">周</div>
+            <div><div class="cmt-name">周末不加班</div><div class="cmt-time">11 月 22 日</div></div>
+          </div>
+          <p>夜归人那期看到一半就停了，因为正在地铁上。回家重新看完，把最后十一分钟的路走了一遍，忽然觉得也没那么难熬。</p>
+          <div class="cmt-meta"><span class="stars">★★★★★</span><span>共鸣</span></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top">
+            <div class="cmt-avatar" style="background:#7a9fb5">陈</div>
+            <div><div class="cmt-name">陈听</div><div class="cmt-time">11 月 20 日</div></div>
+          </div>
+          <p>投了第三次稿终于上了新人榜，编辑给的选题建议很具体，不是那种「再改改」的敷衍。设备借用也解决了我的大问题。</p>
+          <div class="cmt-meta"><span class="stars">★★★★☆</span><span>创作者反馈</span></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top">
+            <div class="cmt-avatar" style="background:#b9798a">许</div>
+            <div><div class="cmt-name">许同学</div><div class="cmt-time">11 月 19 日</div></div>
+          </div>
+          <p>教程类的内容能不能再短一点，情绪急救箱我全程跟完了，但有些理论部分我会拖进度条。行动卡很好用，已经打印贴在书桌前。</p>
+          <div class="cmt-meta"><span class="stars">★★★★☆</span><span>改进建议</span></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top">
+            <div class="cmt-avatar" style="background:#8a8f5c">老</div>
+            <div><div class="cmt-name">老树</div><div class="cmt-time">11 月 17 日</div></div>
+          </div>
+          <p>五十三岁开始看这个平台，本来是为了跟女儿有话聊。现在我自己也每周追更新，尤其是家庭沟通那些，讲得不绕。</p>
+          <div class="cmt-meta"><span class="stars">★★★★★</span><span>长期用户</span></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top">
+            <div class="cmt-avatar" style="background:#3f6577">机</div>
+            <div><div class="cmt-name">机器猫的下午</div><div class="cmt-time">11 月 15 日</div></div>
+          </div>
+          <p>一起看了《两个人的厨房》，我对象全程没说话，看完主动去洗了碗。这大概就是内容的力量吧，谢谢平台。</p>
+          <div class="cmt-meta"><span class="stars">★★★★★</span><span>暖</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 -->
+  <section class="sec band" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">BRAND UPDATES</div>
+          <h2>企业动态 · 久久情操在线官方发布</h2>
+          <p>品牌资讯、内容更新与运营公告，均以官方渠道发布为准。</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-25">2026.11.25</time>
+          <h3>冬季专题第四季正式上线</h3>
+          <p>《靠近一点，就能暖一点》第四季首批发 8 条高清原创视频，涵盖访谈、记录与沟通教程三类内容，支持 4K 下载。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-23">2026.11.23</time>
+          <h3>创作者扶持计划第 4 期开放报名</h3>
+          <p>全年 24 个名额，重点支持县域与非虚构记录方向。报名截止 12 月 20 日，入选者可获得设备借用、剪辑培训与首月流量位。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <h3>情感内容规范 2.0 发布</h3>
+          <p>新增心理干预类选题的伦理复核条款，明确禁止制造对立与诱导付费，所有涉及咨询建议的内容须由持证顾问署名复核。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-10">2026.11.10</time>
+          <h3>公益课程进驻 34 个社区服务中心</h3>
+          <p>平台沟通类课程公益版本完成第三轮交付，累计覆盖 34 个社区，配套教材可免费下载，欢迎机构申请合作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作品牌 -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">PARTNERS</div>
+          <h2>合作品牌 · 共同建设情感内容生态</h2>
+          <p>与专业机构、公益组织与内容伙伴协同，把高品质内容带到更多真实场景。</p>
+        </div>
+      </div>
+      <div class="partner-row">
+        <div class="partner"><i></i>青禾心理咨询</div>
+        <div class="partner"><i></i>城市社区服务中心</div>
+        <div class="partner"><i></i>见微纪录片工作室</div>
+        <div class="partner"><i></i>慢读出版计划</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec band-green" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">HELP CENTER</div>
+          <h2>帮助中心 · 关于久久情操在线的常见问题</h2>
+          <p>观看、投稿、版权与社区规则，你可以在这里快速找到答案。</p>
+        </div>
+      </div>
+      <div class="faq-wrap">
+        <details class="faq" open>
+          <summary>久久情操在线是官方平台吗？如何确认内容来源？</summary>
+          <p>是。久久情操在线官方网站发布的所有视频均带官方水印与编号，可在「精选内容」页核验。任何要求私下转账或提供验证码的行为都不是官方行为。</p>
+        </details>
+        <details class="faq">
+          <summary>观看视频需要付费吗？</summary>
+          <p>基础内容全部免费，高清与 4K 版本、配套行动卡与文字攻略同样开放下载。部分线下工作坊为付费项目，会在报名页面明示价格与退改规则。</p>
+        </details>
+        <details class="faq">
+          <summary>我没有专业背景，可以投稿吗？</summary>
+          <p>可以。我们更看重真实经验与选题动机，而非设备与头衔。投稿时请填写你希望回应的具体困惑，编辑会在 7 个工作日内回复是否进入拍摄辅导。</p>
+        </details>
+        <details class="faq">
+          <summary>投稿后版权归谁？</summary>
+          <p>著作权归创作者所有，平台获得非独占的信息网络传播授权。授权范围、期限与下架流程均在投稿协议中列明，创作者可随时申请下架自己的作品。</p>
+        </details>
+        <details class="faq">
+          <summary>内容里涉及心理咨询建议，有专业审核吗？</summary>
+          <p>有。涉及心理干预的选题须由持证顾问署名复核，并在页面标注审核人。若你发现内容存在误导，可通过页面反馈入口提交，我们会在 24 小时内复核。</p>
+        </details>
+        <details class="faq">
+          <summary>如何参加扶持计划或线下活动？</summary>
+          <p>关注「企业动态」栏目与公告条更新，每期报名均有独立页面与评审标准。线下活动名额有限，报名成功后会收到确认通知与活动须知。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 投稿 -->
+  <section class="sec" id="submit">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的故事交给久久情操在线</h2>
+          <p>无论是关系里的一次顿悟，还是一段安静的日常，都值得被认真记录。投稿入口长期开放，优秀作品将进入官方精编与专题推荐。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-amber" id="openSubmit2">立即投稿</button>
+          <button class="btn btn-ghost" id="copySite" style="background:transparent;color:#f2ead9;border-color:#5f8878">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-brand">
+          <span class="logo-mark">久</span>
+          <strong>久久情操在线</strong>
+        </div>
+        <p>久久情操在线官方网站，专注情感成长与生活治愈的原创视频平台。以真实、高清与专业为标准，持续建设值得信赖的内容生态。</p>
+        <div class="badge-row">
+          <span>原创正版</span><span>高清内容</span><span>持续运营</span><span>用户至上</span>
+        </div>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">精选内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+          <li><a href="#rank">数据榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#deep">品牌解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#voices">用户评价</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li>投稿邮箱：tougao@jiujiuqingcao.example</li>
+          <li>合作咨询：brand@jiujiuqingcao.example</li>
+          <li>工作日 10:00–19:00 在线</li>
+          <li><a href="#submit">进入投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 久久情操在线 官方网站 · 版权所有 · 持续运营中</span>
+      <div class="f-links">
+        <span>备案号：青ICP备20260088号-3</span>
+        <span>网络文化经营许可证</span>
+        <span>隐私与社区规范</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">创作者简介</h3>
+    <div class="m-sub" id="authorMeta"></div>
+    <p id="authorBody" style="font-size:14px;color:#5a6b62"></p>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <div class="m-sub">填写基本信息即可进入选题沟通，编辑将在 7 个工作日内回复。</div>
+    <form id="submitForm">
+      <label for="sfName">称呼</label>
+      <input id="sfName" required placeholder="如何称呼你">
+      <label for="sfContact">联系方式</label>
+      <input id="sfContact" required placeholder="邮箱或手机号">
+      <label for="sfType">投稿类型</label>
+      <select id="sfType">
+        <option>人物访谈</option>
+        <option>日常记录</option>
+        <option>教程干货</option>
+        <option>情感故事</option>
+      </select>
+      <label for="sfDesc">你想回应的困惑</label>
+      <textarea id="sfDesc" placeholder="用一两句话说明选题动机"></textarea>
+      <div class="m-actions">
+        <button type="button" class="btn btn-ghost" data-close>取消</button>
+        <button type="submit" class="btn btn-primary">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== 吸顶阴影 ===== */
+  var header = document.getElementById('siteHeader');
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY || window.pageYOffset;
+    if(header) header.classList.toggle('scrolled', y > 8);
+    if(toTop) toTop.classList.toggle('show', y > 520);
+    highlightNav(y);
+  }, {passive:true});
+
+  /* ===== 移动端导航 ===== */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  if(burger && mainNav){
+    burger.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ===== 导航高亮 ===== */
+  var navLinks = mainNav ? Array.prototype.slice.call(mainNav.querySelectorAll('a')) : [];
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function highlightNav(y){
+    var idx = 0;
+    for(var i=0;i<sections.length;i++){
+      var s = sections[i];
+      if(s && s.offsetTop - 150 <= y) idx = i;
+    }
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+
+  /* ===== Toast ===== */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ===== 搜索 ===== */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var hotKeys = ['情绪管理','家庭沟通','城市夜归','独居生活','职场内耗','治愈影像'];
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchHint.textContent = '试试搜索：' + hotKeys.join(' / ');
+      searchHint.classList.add('show');
+      return;
+    }
+    var hit = hotKeys.filter(function(k){ return k.indexOf(q) !== -1 || q.indexOf(k) !== -1; });
+    if(hit.length){
+      searchHint.textContent = '找到 ' + hit.length + ' 个相关主题：' + hit.join('、') + '，已为你定位到精选内容。';
+    }else{
+      searchHint.textContent = '暂未匹配「' + q + '」的专题，已为你展示精选内容，可换个关键词试试。';
+    }
+    searchHint.classList.add('show');
+    var target = document.getElementById('focus');
+    if(target) target.scrollIntoView({behavior:'smooth'});
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput) searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* ===== 点赞 / 收藏 ===== */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest ? e.target.closest('[data-like]') : null;
+    if(likeBtn){
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      var txt = likeBtn.textContent.trim();
+      var num = parseFloat(txt.replace(/[^\d.]/g,''));
+      var unit = txt.indexOf('万') > -1 ? '万' : '';
+      if(!on){
+        num = num + (unit ? 0.1 : 1);
+        likeBtn.classList.add('on');
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.textContent = '♥ ' + (unit ? num.toFixed(1) : num) + unit;
+        toast('已点赞，感谢你的支持');
+      }else{
+        num = num - (unit ? 0.1 : 1);
+        likeBtn.classList.remove('on');
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.textContent = '♥ ' + (unit ? num.toFixed(1) : num) + unit;
+        toast('已取消点赞');
+      }
+      return;
+    }
+    var favBtn = e.target.closest ? e.target.closest('[data-fav]') : null;
+    if(favBtn){
+      var favOn = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      favBtn.textContent = favOn ? '♥ 已收藏' : '☆ 收藏';
+      toast(favOn ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest ? e.target.closest('[data-copy]') : null;
+    if(copyBtn){
+      copyLink();
+      return;
+    }
+  });
+
+  /* ===== 复制链接 ===== */
+  function copyLink(){
+    var text = '久久情操在线 · 情感成长视频社区（官方页面）';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    }else{
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast('链接已复制，可分享给朋友');
+    }catch(err){
+      toast('复制失败，请手动分享页面');
+    }
+  }
+  var copySiteBtn = document.getElementById('copySite');
+  if(copySiteBtn) copySiteBtn.addEventListener('click', copyLink);
+
+  /* ===== 作者弹窗 ===== */
+  var authorData = {
+    '林知远': {field:'情绪管理 · 咨询师访谈', body:'国家二级心理咨询师，从业十一年。主持《情绪急救箱》系列 142 条视频，把认知行为方法拆成通勤路上能完成的练习。所有涉及干预建议的内容均由其本人署名复核，平台累计答疑超过三千条。'},
+    '沈栖': {field:'亲子沟通 · 家庭教育', body:'中学语文教师转内容创作，长期记录普通家庭里的对话现场。她坚持不剪辑冲突最激烈的部分，认为那才是理解发生的入口。代表作《爸妈听不懂我说的话》累计播放 37 万次，配套开场白清单被大量家庭使用。'},
+    '周与禾': {field:'日常记录 · 关系观察', body:'纪录片摄影出身，擅长用长镜头等待情绪自然出现。夫妻厨房系列拍了三年，从不设计台词。他相信一顿饭的节奏，往往比一场对话更能说明两个人的关系状态，作品多次入选平台年度精编。'},
+    '顾南乔': {field:'职场情绪 · 自我成长', body:'互联网产品经理，用工作方法解决情绪问题。她的视频常带表格与复盘记录，把内耗拆成可量化的触发点。写作直接、少煽情，被观众称为「情绪领域的工具派」，代表作《告别内耗的 21 天记录》。'},
+    '叶眠': {field:'治愈影像 · 独居生活', body:'自由撰稿人与影像作者，专注独居生活的安静记录。画面多为自然光与固定机位，配以手写信旁白。她说自己不做治愈，只是把生活里本来安静的部分留得长一点，社区回信超过四千条。'},
+    '许微澜': {field:'情感故事 · 女性访谈', body:'前杂志编辑，现专注女性生命阶段访谈。她的提问温和但不停留在表面，常追问「那一刻你身体有什么感觉」。作品节奏偏慢，适合深夜完整观看，是平台口碑好评榜常客。'}
+  };
+  var authorMask = document.getElementById('authorMask');
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('[data-author]') : null;
+    if(!btn) return;
+    var name = btn.getAttribute('data-author');
+    var d = authorData[name];
+    if(!d || !authorMask) return;
+    document.getElementById('authorTitle').textContent = name;
+    document.getElementById('authorMeta').textContent = d.field;
+    document.getElementById('authorBody').textContent = d.body;
+    authorMask.classList.add('show');
+  });
+
+  /* ===== 投稿弹窗 ===== */
+  var submitMask = document.getElementById('submitMask');
+  function openSubmit(){
+    if(submitMask) submitMask.classList.add('show');
+  }
+  ['openSubmit1','openSubmit2'].forEach(function(id){
+    var b = document.getElementById(id);
+    if(b) b.addEventListener('click', openSubmit);
+  });
+  var submitForm = document.getElementById('submitForm');
+  if(submitForm) submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    submitMask.classList.remove('show');
+    submitForm.reset();
+    toast('投稿已提交，编辑将在 7 个工作日内联系你');
+  });
+
+  /* 关闭弹窗 */
+  document.addEventListener('click', function(e){
+    if(e.target.hasAttribute && e.target.hasAttribute('data-close')){
+      var mask = e.target.closest('.modal-mask');
+      if(mask) mask.classList.remove('show');
+    }
+    if(e.target.classList && e.target.classList.contains('modal-mask')){
+      e.target.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  /* ===== 回到顶部 ===== */
+  if(toTop) toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ===== 数字滚动 ===== */
+  var counted = false;
+  function runCount(){
+    if(counted) return;
+    var stats = document.querySelectorAll('[data-count]');
+    if(!stats.length) return;
+    counted = true;
+    stats.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var start = null, dur = 1200;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased).toLocaleString('zh-CN');
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ runCount(); io.disconnect(); } });
+    }, {threshold:.3});
+    var heroStats = document.querySelector('.hero-stats');
+    if(heroStats) io.observe(heroStats);
+  }else{
+    runCount();
+  }
+})();
+</script>
+</body>
+  </html>
